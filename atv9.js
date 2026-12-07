@@ -1,0 +1,14 @@
+let n1 = 8;
+let n2 = 6.5;
+let n3 = 9.0;
+let n4 = 7.0;
+let freq1 = 90;
+let freq2 = 85;
+let freq3 = 60;
+let freq4 =75;
+let media = n1+n2+n3+n4;
+let mediaFinal = media /4;
+let mediafreq = freq1+freq2+freq3+freq4;
+let mediaFreqFinal = mediafreq /4;
+console.log("Sua média é :"+mediaFinal);
+console.log("Sua frequencia foi de :"+mediaFreqFinal);

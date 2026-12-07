@@ -1,0 +1,14 @@
+let n1 = 5;
+let n2 = 10;
+let soma = n1+n2;
+let subtracao = n1-n2;
+let multiplicacao = n1*n2;
+let divisao = n1/n2;
+let resto = n1%n2;
+let potencia = n1**n2;
+console.log("soma"+soma);
+console.log("subtracao" +subtracao);
+console.log("multiplicação"+multiplicacao);
+console.log("divisão"+ divisao);
+console.log("resto"+ resto);
+console.log("potencia" +potencia);
